@@ -1,0 +1,30 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Demo 1: Basic Layout,dfs=400|300,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { padding: 20px;},>
+            <child pack-start>
+                <label labna=Hello GTK+!,markup=<span size='x-large' weight='bold'>Hello GTK+!</span>,xlig=0.5,>
+                </label>
+            </child>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=5,hom=TRUE,>
+                    <child pack-start>
+                        <btn lab=Button 1,>
+                        </btn>
+                    </child>
+                    <child pack-start>
+                        <btn lab=Button 2,>
+                        </btn>
+                    </child>
+                    <child pack-start>
+                        <btn lab=Button 3,>
+                        </btn>
+                    </child>
+                </box>
+            </child>
+            <child pack-start>
+                <entry plah=Enter text here,>
+                </entry>
+            </child>
+        </box>
+    </child>
+</window>

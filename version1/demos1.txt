@@ -1,0 +1,87 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Customer Feedback,dfs=600|700,ico=C:\\Users\\USER\\Desktop\\GTK\\exam_tp\\survey.png,back=* { background-color: #f9f9f9;},>
+    <child container-add>
+        <scrollwin >
+            <child container-add>
+                <box orien=GTK_ORIENTATION_VERTICAL,spac=20,border=* { padding: 30px;},>
+                    <child pack-start>
+                        <label labna=Customer Satisfaction Survey,markup=<span size='xx-large' weight='bold'>Customer Satisfaction Survey</span>,xlig=0.5,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <label labna=We value your feedback!,markup=<span color='gray' size='large'>We value your feedback!</span>,xlig=0.5,>
+                        </label>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { border: 1px solid #ddd; border-radius: 10px; padding: 20px; background-color: white;},>
+                            <child pack-start>
+                                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=20,hom=TRUE,>
+                                    <child pack-start>
+                                        <label labna=1. How satisfied are you with our service?,markup=<span weight='bold'>1. How satisfied are you with our service?</span>,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=😠 Very Unsatisfied,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=🙁 Unsatisfied,mainrdb=TRUE,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=😐 Neutral,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=🙂 Satisfied,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=😍 Very Satisfied,>
+                                        </rdbutton>
+                                    </child>
+                                </box>
+                            </child>
+                        </box>
+                    </child>
+                    
+            
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { border: 1px solid #ddd; border-radius: 10px; padding: 20px; background-color: white;},>
+                            <child pack-start>
+                                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=20,hom=TRUE,>
+                                    <child pack-start>
+                                        <label labna=1. How satisfied are you with our service?,markup=<span weight='bold'>1. How satisfied are you with our service?</span>,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=😠 Very Unsatisfied,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=🙁 Unsatisfied,mainrdb=TRUE,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=😐 Neutral,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=🙂 Satisfied,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=😍 Very Satisfied,>
+                                        </rdbutton>
+                                    </child>
+                                </box>
+                            </child>
+                        </box>
+                    </child>
+                    
+                    
+                </box>
+            </child>
+        </scrollwin>
+    </child>
+</window>

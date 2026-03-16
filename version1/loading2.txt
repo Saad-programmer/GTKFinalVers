@@ -1,0 +1,14 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Spinner Demo,dfs=250|150,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=15,border=* { padding: 20px;},>
+            <child pack-start>
+                <label labna=⟳ Processing,markup=<span size='xx-large'>⟳</span>,xlig=0.5,>
+                </label>
+            </child>
+            <child pack-start>
+                <label labna=Please wait...,xlig=0.5,>
+                </label>
+            </child>
+        </box>
+    </child>
+</window>

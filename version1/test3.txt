@@ -1,0 +1,6 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Window Demo,dfs=300|200,>
+    <child container-add>
+        <label labna=Hello World!,xlig=0.5,ylig=0.5,>
+        </label>
+    </child>
+</window>

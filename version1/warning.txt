@@ -1,0 +1,30 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Warning,dfs=300|150,resia=FALSE,modal=TRUE,ico=icon.png,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { padding: 10px;},>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,>
+                    <child pack-start>
+                        <image nmfil=icon.png,rqs=32|32,>
+                        </image>
+                    </child>
+                    <child pack-start>
+                        <label labna=Are you sure?,>
+                        </label>
+                    </child>
+                </box>
+            </child>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=5,hom=TRUE,>
+                    <child pack-start>
+                        <btn lab=OK,>
+                        </btn>
+                    </child>
+                    <child pack-start>
+                        <btn lab=Cancel,>
+                        </btn>
+                    </child>
+                </box>
+            </child>
+        </box>
+    </child>
+</window>

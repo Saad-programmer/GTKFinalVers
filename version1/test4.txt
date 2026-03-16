@@ -1,0 +1,14 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Button Demo,dfs=300|200,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { padding: 20px;},>
+            <child pack-start>
+                <btn lab=Click Me,>
+                </btn>
+            </child>
+            <child pack-start>
+                <btn lab=Exit,signal=destroy,>
+                </btn>
+            </child>
+        </box>
+    </child>
+</window>

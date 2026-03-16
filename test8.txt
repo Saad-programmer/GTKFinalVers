@@ -1,0 +1,23 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Button with Background,dfs=400|300,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=20,border=* { padding: 30px; },>
+            <child pack-start>
+                <label labna=Button with Background Image,xlig=0.5,>
+                </label>
+            </child>
+            
+            <child pack-start>
+                <btn lab=Click Me,back=* { background-image: url("icon.png"); padding: 200px 250px; background-repeat: no-repeat;},>
+                </btn>
+            </child>
+            <child pack-start>
+                <btn lab=_OK,back=* {padding: 200px 250px; },>
+                </btn>
+            </child>
+            <child pack-start>
+                <btn lab=_Quitter,signal=destroy,back=* {padding: 40px 50px; },>
+                </btn>
+            </child>
+        </box>
+    </child>
+</window>

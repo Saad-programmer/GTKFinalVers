@@ -1,0 +1,46 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Progress Stages,dfs=400|250,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=15,border=* { padding: 20px;},>
+            <child pack-start>
+                <label labna=Installation Progress,markup=<span weight='bold'>Installation Progress</span>,xlig=0.5,>
+                </label>
+            </child>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                    <child pack-start>
+                        <label labna=Step 1: Preparing,xlig=0,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <entry text=████████░░,fram=FALSE,>
+                        </entry>
+                    </child>
+                </box>
+            </child>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                    <child pack-start>
+                        <label labna=Step 2: Installing,xlig=0,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <entry text=██████░░░░,fram=FALSE,>
+                        </entry>
+                    </child>
+                </box>
+            </child>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                    <child pack-start>
+                        <label labna=Step 3: Configuring,xlig=0,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <entry text=███░░░░░░░,fram=FALSE,>
+                        </entry>
+                    </child>
+                </box>
+            </child>
+        </box>
+    </child>
+</window>

@@ -1,0 +1,10 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Menu Button Demo,dfs=400|200,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=20,border=* { padding: 20px;},>
+            <child pack-start>
+                <mnbutton direction=GTK_ARROW_DOWN,>
+                </mnbutton>
+            </child>
+        </box>
+    </child>
+</window>

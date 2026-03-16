@@ -1,0 +1,300 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Test des fonction GTK+,dfs=800|800,ico=C:\\Users\\USER\\Desktop\\GTK\\exam_tp\\icon.png,back=* { background-image:url("whiteback.jpg");},>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=9,>
+            <child pack-start>
+                <scrollwin >
+                    <child container-add>
+                        <layout >
+                            <child 0|0>
+                                <menu dir=GTK_PACK_DIRECTION_LTR,>
+                                    <item label=File,>
+                                        <item label=open,>
+                                        </item >
+                                        <item label=close,>
+                                        </item >
+                                    </item >
+                                    <item label=Outils,>
+                                        <item label=search,>
+                                        </item >
+                                        <item label=Add,>
+                                        </item >
+                                    </item >
+                                    <item label=Infos,>
+                                        <item label=User,>
+                                            <item label=Add,>
+                                            </item >
+                                            <item label=Delete,>
+                                            </item >
+                                        </item >
+                                        <item label=Create,>
+                                        </item >
+                                    </item >
+                                </menu >
+                            </child>
+                            
+                            <child 0|60>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Vos connaissances de GTK+,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <box hom=,orien=GTK_ORIENTATION_HORIZONTAL,spac=2,border=* { border: black solid 2px;},>
+                                            <child pack-start>
+                                                <rdbutton label=Faible,mainrdb=TRUE,>
+                                                </rdbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <rdbutton label=Moyen,>
+                                                </rdbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <rdbutton label=Bien,>
+                                                </rdbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <rdbutton label=Trés bien,>
+                                                </rdbutton>
+                                            </child>
+                                        </box >
+                                    </child>
+                                </box >
+                            </child>
+                            
+                            <!-- Vos commentaires de GTK+ -->
+                            <child 0|150>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Vos commentaires de GTK+,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <box hom=,orien=GTK_ORIENTATION_HORIZONTAL,spac=2,border=* { border: black solid 2px;},>
+                                            <child pack-start>
+                                                <ckbutton label=Convivial,>
+                                                </ckbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <ckbutton label=Intéressant,>
+                                                </ckbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <ckbutton label=Facile à utiliser,>
+                                                </ckbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <ckbutton label=Optimise le travail,>
+                                                </ckbutton>
+                                            </child>
+                                        </box >
+                                    </child>
+                                </box >
+                            </child>
+                            
+                            <!-- Choix de date -->
+                            <child 0|240>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Choix de date,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <box hom=,orien=GTK_ORIENTATION_HORIZONTAL,spac=2,>
+                                            <child pack-start>
+                                                <label labna=Jour,>
+                                                </label>
+                                            </child>
+                                            <child pack-start>
+                                                <combotext >
+                                                    <text value=1,visib=TRUE,>
+                                                    </text>
+                                                    <text value=2,>
+                                                    </text>
+                                                    <text value=3,>
+                                                    </text>
+                                                </combotext >
+                                            </child>
+                                            <child pack-start>
+                                                <label labna=mois,>
+                                                </label>
+                                            </child>
+                                            <child pack-start>
+                                                <combotext >
+                                                    <text value=Janvier,visib=TRUE,>
+                                                    </text>
+                                                    <text value=Février,>
+                                                    </text>
+                                                    <text value=Mars,>
+                                                    </text>
+                                                </combotext >
+                                            </child>
+                                            <child pack-start>
+                                                <label labna=année,>
+                                                </label>
+                                            </child>
+                                            <child pack-start>
+                                                <combotext >
+                                                    <text value=2024,visib=TRUE,>
+                                                    </text>
+                                                    <text value=2025,>
+                                                    </text>
+                                                </combotext >
+                                            </child>
+                                        </box >
+                                    </child>
+                                </box >
+                            </child>
+                            
+                            <!-- Faire un choix combo -->
+                            <child 0|340>
+                                <combotext >
+                                    <text value=Faire un choix,visib=TRUE,>
+                                    </text>
+                                    <text value=Option 1,>
+                                    </text>
+                                    <text value=Option 2,>
+                                    </text>
+                                </combotext >
+                            </child>
+                            
+                            <!-- Entry field -->
+                            <child 0|400>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Mot de passe:,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <entry vis=FALSE,mxen=8,fram=TRUE,purp=GTK_INPUT_PURPOSE_PASSWORD,plah=Entrez mot de passe,>
+                                        </entry>
+                                    </child>
+                                </box>
+                            </child>
+                            
+                            <!-- Le corona Virus -->
+                            <child 400|60>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Le corona Virus,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <box hom=,orien=GTK_ORIENTATION_HORIZONTAL,spac=2,border=* { border: black solid 2px;},>
+                                            <child pack-start>
+                                                <rdbutton label=Malade,mainrdb=TRUE,>
+                                                </rdbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <rdbutton label=Suspect,>
+                                                </rdbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <rdbutton label=Guéri,>
+                                                </rdbutton>
+                                            </child>
+                                            <child pack-start>
+                                                <rdbutton label=Sain,>
+                                                </rdbutton>
+                                            </child>
+                                        </box >
+                                    </child>
+                                </box >
+                            </child>
+                            
+                            <!-- Progress Bar -->
+                            <child 400|160>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Progression:,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <progress fraction=0.65,show_text=TRUE,text=65%,>
+                                        </progress>
+                                    </child>
+                                </box>
+                            </child>
+                            
+                            <!-- Spinner -->
+                            <child 400|220>
+                                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,>
+                                    <child pack-start>
+                                        <label labna=Chargement:,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <spinner active=TRUE,>
+                                        </spinner>
+                                    </child>
+                                </box>
+                            </child>
+                            
+                            <!-- Link Button -->
+                            <child 400|270>
+                                <linkbutton label=Visiter GTK,url=https://www.gtk.org,>
+                                </linkbutton>
+                            </child>
+                            
+                            <!-- Toggle Button -->
+                            <child 400|320>
+                                <tglbutton label=Activer/Désactiver,>
+                                </tglbutton>
+                            </child>
+                            
+                            <!-- Image Icons -->
+                            <child 400|380>
+                                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=15,>
+                                    <child pack-start>
+                                        <image icona=folder-open,icons=GTK_ICON_SIZE_MENU,>
+                                        </image>
+                                    </child>
+                                    <child pack-start>
+                                        <image icona=document-save,icons=GTK_ICON_SIZE_MENU,>
+                                        </image>
+                                    </child>
+                                    <child pack-start>
+                                        <image icona=edit-cut,icons=GTK_ICON_SIZE_MENU,>
+                                        </image>
+                                    </child>
+                                </box>
+                            </child>
+                            
+                            <!-- OK and Quit Buttons -->
+                            <child 400|450>
+                                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,>
+                                    <child pack-start>
+                                        <btn mnemonic=OK,back=* { background-color: #4CAF50; color: white; padding: 8px 20px; border-radius: 3px;},signal=func,>
+                                        </btn>
+                                    </child>
+                                    <child pack-start>
+                                        <btn mnemonic=Quitter,back=* { background-color: #f44336; color: white; padding: 8px 20px; border-radius: 3px;},signal=destroy,>
+                                        </btn>
+                                    </child>
+                                </box >
+                            </child>
+                            
+                            <!-- Text View -->
+                            <child 400|520>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <label labna=Zone de texte:,>
+                                        </label>
+                                    </child>
+                                    <child pack-start>
+                                        <scrollwin rqs=300|100,>
+                                            <child container-add>
+                                                <text >
+                                                </text>
+                                            </child>
+                                        </scrollwin>
+                                    </child>
+                                </box>
+                            </child>
+                            
+                        </layout>
+                    </child>
+                </scrollwin>
+            </child>
+        </box >
+    </child>
+</window>

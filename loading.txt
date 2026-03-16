@@ -1,0 +1,18 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Progress Demo,dfs=350|150,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=15,border=* { padding: 20px;},>
+            <child pack-start>
+                <label labna=Downloading...,markup=<span weight='bold'>Downloading...</span>,xlig=0.5,>
+                </label>
+            </child>
+            <child pack-start>
+                <entry text=████████░░░░░░░░░░░░,fram=FALSE,>
+                </entry>
+            </child>
+            <child pack-start>
+                <label labna=45% complete,xlig=0.5,>
+                </label>
+            </child>
+        </box>
+    </child>
+</window>

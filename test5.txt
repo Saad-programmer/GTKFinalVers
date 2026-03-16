@@ -1,0 +1,26 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Success,dfs=300|150,modal=TRUE,resia=FALSE,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=15,border=* { padding: 20px;},>
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,>
+                    <child pack-start>
+                        <label labna=✅,markup=<span color='green' size='x-large'>✅</span>,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <label labna=Success,markup=<span weight='bold' color='green'>Success</span>,>
+                        </label>
+                    </child>
+                </box>
+            </child>
+            <child pack-start>
+                <label labna=Operation completed!,xlig=0.5,>
+                </label>
+            </child>
+            <child pack-start>
+                <btn lab=OK,>
+                </btn>
+            </child>
+        </box>
+    </child>
+</window>

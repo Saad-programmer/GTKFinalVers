@@ -1,0 +1,10 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Test,dfs=300|200,>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { padding: 10px; },>
+            <child pack-start>
+                <btn lab=OK,back=* { background-color: blue; color: yellow; },>
+                </btn>
+            </child>
+        </box>
+    </child>
+</window>

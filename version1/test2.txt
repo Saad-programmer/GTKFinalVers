@@ -1,0 +1,112 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Demo 3: Form Inputs,dfs=450|500,>
+    <child container-add>
+        <scrollwin >
+            <child container-add>
+                <box orien=GTK_ORIENTATION_VERTICAL,spac=15,border=* { padding: 20px;},>
+                    <child pack-start>
+                        <label labna=User Registration Form,markup=<span size='large' weight='bold'>User Registration Form</span>,xlig=0.5,>
+                        </label>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                            <child pack-start>
+                                <label labna=Full Name:,xlig=0,>
+                                </label>
+                            </child>
+                            <child pack-start>
+                                <entry plah=Enter your full name,>
+                                </entry>
+                            </child>
+                        </box>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                            <child pack-start>
+                                <label labna=Email:,xlig=0,>
+                                </label>
+                            </child>
+                            <child pack-start>
+                                <entry purp=GTK_INPUT_PURPOSE_EMAIL,plah=example@email.com,>
+                                </entry>
+                            </child>
+                        </box>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                            <child pack-start>
+                                <label labna=Password:,xlig=0,>
+                                </label>
+                            </child>
+                            <child pack-start>
+                                <entry vis=FALSE,mxen=20,plah=Enter password,>
+                                </entry>
+                            </child>
+                        </box>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                            <child pack-start>
+                                <label labna=Gender:,xlig=0,>
+                                </label>
+                            </child>
+                            <child pack-start>
+                                <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,>
+                                    <child pack-start>
+                                        <rdbutton label=Male,mainrdb=TRUE,>
+                                        </rdbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <rdbutton label=Female,>
+                                        </rdbutton>
+                                    </child>
+                                </box>
+                            </child>
+                        </box>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+                            <child pack-start>
+                                <label labna=Interests:,xlig=0,>
+                                </label>
+                            </child>
+                            <child pack-start>
+                                <box orien=GTK_ORIENTATION_VERTICAL,spac=2,>
+                                    <child pack-start>
+                                        <ckbutton label=Sports,>
+                                        </ckbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <ckbutton label=Music,>
+                                        </ckbutton>
+                                    </child>
+                                    <child pack-start>
+                                        <ckbutton label=Reading,>
+                                        </ckbutton>
+                                    </child>
+                                </box>
+                            </child>
+                        </box>
+                    </child>
+                    
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,hom=TRUE,>
+                            <child pack-start>
+                                <btn lab=Submit,>
+                                </btn>
+                            </child>
+                            <child pack-start>
+                                <btn lab=Clear,>
+                                </btn>
+                            </child>
+                        </box>
+                    </child>
+                </box>
+            </child>
+        </scrollwin>
+    </child>
+</window>

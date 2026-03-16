@@ -1,0 +1,103 @@
+<window typewin=GTK_WINDOW_TOPLEVEL,title=Menu GTK,dfs=600|700,ico=icon.png,back=* { background-color: #f9f9f9;},>
+    <child container-add>
+        <box orien=GTK_ORIENTATION_VERTICAL,spac=5,>
+            <!-- Menu Bar -->
+            <child pack-start>
+                <menu dir=GTK_PACK_DIRECTION_LTR,>
+                    <item mnemo=_File,>
+                        <item mnemo=_New,short=Ctrl+N,icon=document-new,>
+                        </item>
+                        <item mnemo=_Open,short=Ctrl+O,icon=document-open,>
+                        </item>
+                        <item mnemo=---------,>
+                        </item>
+                        <item mnemo=_Save,short=Ctrl+S,icon=document-save,>
+                        </item>
+                        <item mnemo=---------,>
+                        </item>
+                        <item mnemo=_Exit,short=Ctrl+Q,icon=application-exit,>
+                        </item>
+                    </item>
+                    <item mnemo=_Edit,>
+                        <item mnemo=_Undo,short=Ctrl+Z,icon=edit-undo,>
+                        </item>
+                        <item mnemo=_Redo,short=Ctrl+Y,icon=edit-redo,>
+                        </item>
+                        <item mnemo=---------,>
+                        </item>
+                        <item mnemo=Cu_t,short=Ctrl+X,icon=edit-cut,>
+                        </item>
+                        <item mnemo=_Copy,short=Ctrl+C,icon=edit-copy,>
+                        </item>
+                        <item mnemo=_Paste,short=Ctrl+V,icon=edit-paste,>
+                        </item>
+                    </item>
+                    <item mnemo=_View,>
+                        <item mnemo=_Zoom In,short=Ctrl++,icon=zoom-in,>
+                        </item>
+                        <item mnemo=Zoom _Out,short=Ctrl+-,icon=zoom-out,>
+                        </item>
+                        <item mnemo=---------,>
+                        </item>
+                        <item mnemo=_Fullscreen,short=F11,icon=view-fullscreen,>
+                        </item>
+                    </item>
+                    <item mnemo=_Help,>
+                        <item mnemo=_About,icon=help-about,>
+                        </item>
+                    </item>
+                </menu>
+            </child>
+            
+            <!-- Toolbar -->
+            <child pack-start>
+                <toolbar shoar=TRUE,icsiz=GTK_ICON_SIZE_SMALL_TOOLBAR,styl=GTK_TOOLBAR_BOTH_HORIZ,>
+                    <item label=New,icnam=document-new,toltex=Create new file,>
+                    </item>
+                    <item label=Open,icnam=document-open,toltex=Open file,>
+                    </item>
+                    <item label=Save,icnam=document-save,toltex=Save file,>
+                    </item>
+                    <item label=separtor,>
+                    </item>
+                    <item label=Cut,icnam=edit-cut,toltex=Cut selection,>
+                    </item>
+                    <item label=Copy,icnam=edit-copy,toltex=Copy selection,>
+                    </item>
+                    <item label=Paste,icnam=edit-paste,toltex=Paste from clipboard,>
+                    </item>
+                    <item label=separtor,>
+                    </item>
+                    <item label=About,icnam=help-about,toltex=About this application,>
+                    </item>
+                </toolbar>
+            </child>
+            
+            <!-- Simple Content Area -->
+            <child pack-start>
+                <box orien=GTK_ORIENTATION_VERTICAL,spac=10,border=* { padding: 20px;},>
+                    <child pack-start>
+                        <label labna=Menu and Toolbar Demo,markup=<span size='x-large' weight='bold'>Menu and Toolbar Demo</span>,xlig=0.5,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <label labna=Click on menus to see submenus with icons and shortcuts,xlig=0.5,>
+                        </label>
+                    </child>
+                    <child pack-start>
+                        <box orien=GTK_ORIENTATION_HORIZONTAL,spac=10,hom=TRUE,>
+                            <child pack-start>
+                                <btn lab=OK,back=* { background-color: #4CAF50; color: white; padding: 8px 20px; border-radius: 3px;},>
+                                </btn>
+                            </child>
+                            <child pack-start>
+                                <btn lab=Cancel,back=* { background-color: #f44336; color: white; padding: 8px 20px; border-radius: 3px;},>
+                                </btn>
+                            </child>
+                        </box>
+                    </child>
+                </box>
+            </child>
+        </box>
+    </child>
+</window>

@@ -1,0 +1,126 @@
+#ifndef LABEL_H
+#define LABEL_H
+
+#include "functions.h"
+
+typedef struct
+{
+    GtkWidget* label;
+    gchar* text;
+    gint typetext;
+    gchar* markup_text;
+    gchar* markup_text_with_mnemonic;
+    gchar* pattern;
+    GtkJustification justify;
+    gdouble xalign;
+    gdouble yalign;
+    PangoEllipsizeMode ellipsis;
+    gboolean selectable;
+} label;
+
+label* creer_initialiser_label()
+{
+    label* lb = (label*)malloc(sizeof(label));
+    if (!lb)
+    {
+        printf("\nErreur d'allocation memoire pour label!");
+        exit(0);
+    }
+    lb->label = NULL;
+    lb->text = "";
+    lb->typetext = 0;
+    lb->markup_text = NULL;
+    lb->markup_text_with_mnemonic = NULL;
+    lb->pattern = NULL;
+    lb->justify = GTK_JUSTIFY_LEFT;
+    lb->ellipsis = PANGO_ELLIPSIZE_NONE;
+    lb->selectable = FALSE;
+    lb->xalign = 0.5;
+    lb->yalign = 0.5;
+    return lb;
+}
+
+void make_label(label* label_info)
+{
+    if (!label_info)
+    {
+        printf("\nErreur : label n'existe pas");
+        exit(0);
+    }
+    if (!label_info->typetext)
+        label_info->label = gtk_label_new(label_info->text);
+    else
+        label_info->label = gtk_label_new_with_mnemonic(label_info->text);
+    
+    if (label_info->markup_text)
+        gtk_label_set_markup(GTK_LABEL(label_info->label),
+                             label_info->markup_text);
+    if (label_info->markup_text_with_mnemonic)
+        gtk_label_set_markup_with_mnemonic(GTK_LABEL(label_info->label),
+                                        label_info->markup_text_with_mnemonic);
+    if (label_info->pattern)
+        gtk_label_set_pattern(GTK_LABEL(label_info->label),
+                              atoi(label_info->pattern));
+    
+    gtk_label_set_justify(GTK_LABEL(label_info->label), label_info->justify);
+    gtk_label_set_xalign(GTK_LABEL(label_info->label),
+                         (gfloat)label_info->xalign);
+    gtk_label_set_yalign(GTK_LABEL(label_info->label),
+                         (gfloat)label_info->yalign);
+    gtk_label_set_ellipsize(GTK_LABEL(label_info->label),
+                            label_info->ellipsis);
+    gtk_label_set_selectable(GTK_LABEL(label_info->label),
+                             label_info->selectable);
+}
+
+label* remplir_label(FILE* f1)
+{
+    label* lab = creer_initialiser_label();
+    obj_att* p = NULL;
+    p = lire_att(f1);
+    while (p)
+    {
+        if (!strcmp(p->attribut, "label"))
+        {
+            lab->text = p->valeur;
+            lab->typetext = 0;
+        }
+        else if (!strcmp(p->attribut, "mnemonic"))
+        {
+            lab->text = p->valeur;
+            lab->typetext = 1;
+        }
+        else if (!strcmp(p->attribut, "label-markup"))
+            lab->markup_text = p->valeur;
+        else if (!strcmp(p->attribut, "label-markup-mnemonic"))
+            lab->markup_text_with_mnemonic = p->valeur;
+        else if (!strcmp(p->attribut, "pattern")) lab->pattern = p->valeur;
+        else if (!strcmp(p->attribut, "justify"))
+        {
+            if (!strcmp(p->valeur, "RIGHT")) lab->justify = GTK_JUSTIFY_RIGHT;
+            else if (!strcmp(p->valeur, "CENTER"))
+                lab->justify = GTK_JUSTIFY_CENTER;
+            else if (!strcmp(p->valeur, "FILL"))
+                lab->justify = GTK_JUSTIFY_FILL;
+        }
+        else if (!strcmp(p->attribut, "xalign")) lab->xalign = atof(p->valeur);
+        else if (!strcmp(p->attribut, "yalign")) lab->yalign = atof(p->valeur);
+        else if (!strcmp(p->attribut, "ellipsis"))
+        {
+            if (!strcmp(p->valeur, "START"))
+                lab->ellipsis = PANGO_ELLIPSIZE_START;
+            else if (!strcmp(p->valeur, "MIDDLE"))
+                lab->ellipsis = PANGO_ELLIPSIZE_MIDDLE;
+            else if (!strcmp(p->valeur, "END"))
+                lab->ellipsis = PANGO_ELLIPSIZE_END;
+        }
+        else if (!strcmp(p->attribut, "selectable"))
+        {
+            if (!strcmp(p->valeur, "TRUE")) lab->selectable = TRUE;
+        }
+        p = p->suiv;
+    }
+    return lab;
+}
+
+#endif
